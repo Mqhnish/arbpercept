@@ -4,7 +4,7 @@ import os, pathlib
 os.makedirs(pathlib.Path(__file__).resolve().parents[2] / "data" / "carry" / "data", exist_ok=True)
 os.makedirs(pathlib.Path(__file__).resolve().parents[2] / "data" / "carry" / "wide", exist_ok=True)
 os.chdir(pathlib.Path(__file__).resolve().parents[2] / "data" / "carry")  # downloads live here (not in git)
-import glob, itertools, os, sys, numpy as np, pandas as pd
+import glob, itertools, os, numpy as np, pandas as pd
 SPLIT = pd.Timestamp("2025-07-01")
 def load():
     F, PS, PP, TP, TS = {}, {}, {}, {}, {}
